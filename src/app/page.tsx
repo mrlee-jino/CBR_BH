@@ -87,6 +87,20 @@ export default async function Home() {
                 Starting in <strong>Cabadbaran City, Philippines</strong>
               </span>
             </div>
+            <div className="hero-search-wrapper">
+              <HeroSearch />
+              <div className="hero-search-note">
+                <span>
+                  <Check size={14} aria-hidden="true" /> Monthly rentals, made simpler
+                </span>
+                <span>
+                  <Sprout size={14} aria-hidden="true" /> Built with local living in mind
+                </span>
+                <Link href="/preview">
+                  About Cabahay <ArrowUpRight size={13} aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
           </div>
           <div className="hero-art">
             <div className="hero-orbit" />
@@ -114,20 +128,6 @@ export default async function Home() {
             <span className="art-caption">
               An illustration of possibility. Not an actual listing.
             </span>
-          </div>
-          <div className="hero-search-wrapper">
-            <HeroSearch />
-            <div className="hero-search-note">
-              <span>
-                <Check size={14} aria-hidden="true" /> Monthly rentals, made simpler
-              </span>
-              <span>
-                <Sprout size={14} aria-hidden="true" /> Built with local living in mind
-              </span>
-              <Link href="/preview">
-                About Cabahay <ArrowUpRight size={13} aria-hidden="true" />
-              </Link>
-            </div>
           </div>
         </div>
       </section>
